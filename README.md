@@ -25,12 +25,12 @@ O RetroSpark é **só o console**. Ele **não vem com jogos nem com BIOS** e nã
 - Alguns consoles precisam do **arquivo de BIOS do próprio aparelho**. Ele também é seu: copie do seu console.
 - Use só jogos e BIOS que você tem o direito de usar.
 
-> **Versão prévia (0.x).** Nesta fase, os emuladores ficam na pasta `RetroSpark\emuladores` da sua pasta de usuário. A instalação automática dos emuladores chega numa próxima versão, e ela vai aparecer aqui sozinha, como atualização.
+> **Emuladores: o RetroSpark cuida disso.** Na primeira configuração ele vê quais sistemas você tem e baixa dos sites oficiais o RetroArch, os núcleos e emuladores como PCSX2, Dolphin, PPSSPP, Cemu, RPCS3, xemu e Xenia, com barra de progresso. Se faltar algo depois, ele baixa sozinho ao abrir ou na hora de jogar.
 
 ## 🖼️ Telas
 
 <p align="center"><img src="telas/boasvindas.png" width="49%" alt="Boas-vindas da primeira configuração"> <img src="telas/perfil.png" width="49%" alt="Criação do perfil"></p>
-<p align="center"><img src="telas/perfis.png" width="49%" alt="Quem está jogando?"> <img src="telas/favorito.png" width="49%" alt="Sistema favorito"></p>
+<p align="center"><img src="telas/perfis.png" width="49%" alt="Quem está jogando?"> <img src="telas/preparo.png" width="49%" alt="Preparando o console: baixa os emuladores"></p>
 <p align="center"><img src="telas/biblioteca.png" width="49%" alt="Biblioteca com capa, vídeo e conquistas"> <img src="telas/jogar.png" width="49%" alt="Jogar ou criar sala online"></p>
 <p align="center"><img src="telas/loja.png" width="49%" alt="Adicionar jogos"> <img src="telas/inicio.png" width="49%" alt="Tela inicial"></p>
 
@@ -39,6 +39,7 @@ O RetroSpark é **só o console**. Ele **não vem com jogos nem com BIOS** e nã
 ## ✨ O que ele faz
 
 **Como um console de verdade**
+- **Prepara tudo sozinho**: baixa dos sites oficiais os emuladores que os seus jogos precisam, com barra de progresso.
 - **Primeira configuração** passo a passo, com avançar e voltar pelo controle: idioma, onde estão os jogos, perfil, sistema favorito, apelido online e contas.
 - **Perfis** para a casa toda (até 8), cada um com avatar, cor, sistema favorito, apelido e as **próprias contas**. Na abertura: *Quem está jogando?*
 - Tudo funciona pelo **controle** (Xbox, PlayStation e genéricos), além de teclado e mouse.
