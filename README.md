@@ -91,7 +91,7 @@ Conquista da semana, homebrews grátis para jogar na hora, notícias e lançamen
 
 1. Abra a [**versão mais nova**](https://github.com/Dan-Vaz/retrospark-releases/releases/latest) e baixe o arquivo `RetroSpark-Setup-….exe`.
 2. Abra o arquivo. O Windows pode mostrar um aviso azul, porque o programa não tem assinatura paga: clique em **Mais informações** e em **Executar assim mesmo**.
-3. Siga a primeira configuração com o controle ou o mouse.
+3. Siga a primeira configuração com o controle ou o mouse. Se quiser, o RetroSpark abre sozinho quando você liga o computador, como um videogame.
 
 <table><tr>
 <td width="33%"><img src="telas/wz-perfil.jpg" alt="Criar o perfil"></td>
