@@ -112,6 +112,7 @@ Conquista da semana, homebrews grátis para jogar na hora, notícias e lançamen
 | **Start** | Opções da tela. No Início, troca de perfil |
 | **Select** | Notificações e downloads |
 | **Select + Start** (segurar) | Sair do jogo |
+| **Select + X** / **Select + Y** | Salvar o ponto exato do jogo / voltar a ele (jogos do RetroArch) |
 
 ## 🕹️ Sistemas
 
