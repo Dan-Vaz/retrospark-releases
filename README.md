@@ -35,7 +35,7 @@ O **RetroSpark** transforma o seu PC em um console de jogos clássicos. Você li
 </tr>
 <tr>
 <td valign="top"><h3>☁️ Jogos na nuvem</h3>Os jogos ficam no Sync.com ou em uma nuvem WebDAV e baixam só na hora de jogar.</td>
-<td valign="top"><h3>💾 Saves em todo lugar</h3>Pare em um PC e continue em outro. O save sobe sozinho quando você fecha o jogo.</td>
+<td valign="top"><h3>💾 Saves em todo lugar</h3>Pare em um PC e continue em outro. O save sobe sozinho quando você fecha o jogo. Vale também para PS2, GameCube, Wii, Switch, PS3 e Xbox.</td>
 <td valign="top"><h3>🎨 A sua cara</h3>Quatro estilos de tela inicial, cinco temas de cores, abertura animada com som.</td>
 </tr>
 </table>
