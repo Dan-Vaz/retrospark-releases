@@ -91,19 +91,20 @@ Conquista da semana, homebrews grátis para jogar na hora, notícias e lançamen
 
 1. Abra a [**versão mais nova**](https://github.com/Dan-Vaz/retrospark-releases/releases/latest) e baixe o arquivo `RetroSpark-Setup-….exe`.
 2. Abra o arquivo. O Windows pode mostrar um aviso azul, porque o programa não tem assinatura paga: clique em **Mais informações** e em **Executar assim mesmo**.
-3. Siga a primeira configuração com o controle ou o mouse. Se quiser, o RetroSpark abre sozinho quando você liga o computador, como um videogame.
+3. Escolha **em qual disco** guardar tudo: jogos, saves, capas, vídeos e emuladores. Prefira o que tem mais espaço livre. Dá para mudar depois em **Ajustes › Disco**.
+4. Siga a primeira configuração com o controle ou o mouse. Se quiser, o RetroSpark abre sozinho quando você liga o computador, como um videogame.
 
 <table><tr>
-<td width="33%"><img src="telas/wz-perfil.jpg" alt="Criar o perfil"></td>
+<td width="33%"><img src="telas/wz-disco.jpg" alt="Escolher em qual disco guardar tudo"></td>
 <td width="33%"><img src="telas/wz-jogos.jpg" alt="Escolher onde estão os jogos"></td>
 <td width="33%"><img src="telas/wz-componentes.jpg" alt="Componentes do Windows"></td>
 </tr></table>
 
 **Precisa de:** Windows 10 ou 11 de 64 bits. Qualquer placa de vídeo serve para os consoles antigos; PS3 e PS4 pedem uma com Vulkan.
 
-📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 28 páginas, com o passo a passo de tudo o que você precisa colocar, e está pronto para imprimir.
+📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 29 páginas, com o passo a passo de tudo o que você precisa colocar, e está pronto para imprimir.
 
-🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 23 páginas: núcleos, emuladores, sincronia dos jogos, segurança, limites conhecidos e próximas atualizações.
+🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 24 páginas: núcleos, emuladores, sincronia dos jogos, segurança, limites conhecidos e próximas atualizações.
 
 ## 🧰 Deixar tudo pronto
 
@@ -113,7 +114,7 @@ O RetroSpark baixa sozinho os emuladores principais e as capas. Estas partes sã
 
 **2. Contas (opcional).** Em **Ajustes › Contas**, entre no RetroAchievements (conquistas) e no ScreenScraper (vídeos). As duas são grátis.
 
-**3. BIOS.** Só alguns consoles pedem. Copie a do seu próprio aparelho para `C:\Users\seu nome\RetroSpark\bios`, com o nome exato:
+**3. BIOS.** Só alguns consoles pedem. Copie a do seu próprio aparelho para a pasta `bios` do RetroSpark (o endereço aparece em **Ajustes › Disco**; o normal é `C:\Users\seu nome\RetroSpark\bios`), com o nome exato:
 
 | Console | Arquivo |
 |---|---|
@@ -165,6 +166,8 @@ O RetroSpark baixa sozinho os emuladores principais e as capas. Estas partes sã
 ## ❓ Perguntas comuns
 
 <details><summary><b>Vocês fornecem jogos ou BIOS?</b></summary><br>Não. O RetroSpark é só o console.</details>
+
+<details><summary><b>Dá para mudar o RetroSpark de disco depois?</b></summary><br>Dá. Em <b>Ajustes › Disco › Mudar de disco</b>, ele leva jogos, saves, capas, vídeos e emuladores. Cada arquivo é conferido antes de sair do disco antigo, e, se faltar luz, a mudança continua de onde parou.</details>
 
 <details><summary><b>Instalei e a Biblioteca está vazia. E agora?</b></summary><br>Ponha os seus jogos na pasta de ROMs (<b>Ajustes › Jogos e pastas › Abrir a pasta de ROMs</b>), arraste um jogo para a janela ou conecte a sua nuvem. Depois escolha o que quer em <b>Adicionar jogos</b>.</details>
 
