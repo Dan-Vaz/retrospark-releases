@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#-recursos">Recursos</a> · <a href="#-como-instalar">Como instalar</a> · <a href="#-controle">Controle</a> · <a href="#-sistemas">Sistemas</a> · <a href="#-perguntas-comuns">Perguntas</a> · <a href="#-créditos">Créditos</a>
+  <a href="#-recursos">Recursos</a> · <a href="#-como-instalar">Como instalar</a> · <a href="#-deixar-tudo-pronto">Deixar tudo pronto</a> · <a href="#-controle">Controle</a> · <a href="#-sistemas">Sistemas</a> · <a href="#-perguntas-comuns">Perguntas</a> · <a href="#-créditos">Créditos</a>
 </p>
 
 ---
@@ -101,9 +101,41 @@ Conquista da semana, homebrews grátis para jogar na hora, notícias e lançamen
 
 **Precisa de:** Windows 10 ou 11 de 64 bits. Qualquer placa de vídeo serve para os consoles antigos; PS3 e PS4 pedem uma com Vulkan.
 
-📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 24 páginas e está pronto para imprimir.
+📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 28 páginas, com o passo a passo de tudo o que você precisa colocar, e está pronto para imprimir.
 
 🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 23 páginas: núcleos, emuladores, sincronia dos jogos, segurança, limites conhecidos e próximas atualizações.
+
+## 🧰 Deixar tudo pronto
+
+O RetroSpark baixa sozinho os emuladores principais e as capas. Estas partes são com você:
+
+**1. Jogos.** Em **Ajustes › Jogos e pastas**, abra a pasta de ROMs, copie cada jogo para a pasta do console dele e escolha **Atualizar a Biblioteca**. Ou conecte o seu Sync.com.
+
+**2. Contas (opcional).** Em **Ajustes › Contas**, entre no RetroAchievements (conquistas) e no ScreenScraper (vídeos). As duas são grátis.
+
+**3. BIOS.** Só alguns consoles pedem. Copie a do seu próprio aparelho para `C:\Users\seu nome\RetroSpark\bios`, com o nome exato:
+
+| Console | Arquivo |
+|---|---|
+| PlayStation | `scph5500.bin` (Japão), `scph5501.bin` (EUA), `scph5502.bin` (Europa) |
+| Mega CD | `bios_CD_U.bin` (EUA), `bios_CD_E.bin` (Europa), `bios_CD_J.bin` (Japão) |
+| Saturn | `kronos/saturn_bios.bin` |
+| PC Engine CD | `syscard3.pce` |
+| Neo Geo / Neo Geo CD | `fbneo/neogeo.zip` / `neocd/neocd.bin` |
+| Naomi / Atomiswave | `dc/naomi.zip` / `dc/awbios.zip` |
+| 3DO | `panafz1.bin`, `panafz10.bin` ou `goldstar.bin` |
+
+**4. Consoles com ajuste próprio.** Uma vez só, abrindo o emulador em `RetroSpark\emuladores`:
+
+| Console | O que fazer |
+|---|---|
+| PlayStation 2 | Ponha a BIOS na pasta `bios`, abra o PCSX2 e escolha essa pasta no assistente |
+| PlayStation 3 | Baixe o `PS3UPDAT.PUP` no site da PlayStation. No RPCS3: **File › Install Firmware** |
+| PS Vita | No Vita3K, instale o firmware e as fontes, do site da PlayStation |
+| Switch | Ponha o seu `prod.keys` em `bios\switch`. No Ryujinx: **Actions › Install Firmware** |
+| Xbox | No xemu, em **Machine › Settings › System**, escolha a boot ROM, a BIOS e a imagem do HD |
+
+**5. Emuladores mais raros.** Model 2, Naomi 2, Hikaru, Gaelco, Triforce, Jaguar CD, OpenBOR, Solarus, Visual Pinball, Future Pinball, SAM Coupé e Oric precisam ser baixados por você. O [manual](Manual-do-RetroSpark.pdf) traz a pasta e o nome de cada um, e a lista completa de BIOS.
 
 ## 🎮 Controle
 
