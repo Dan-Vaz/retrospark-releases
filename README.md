@@ -103,7 +103,7 @@ Conquista da semana, homebrews grátis para jogar na hora, notícias e lançamen
 
 📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 24 páginas e está pronto para imprimir.
 
-🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 22 páginas: núcleos, emuladores, sincronia dos jogos, segurança e limites conhecidos.
+🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 23 páginas: núcleos, emuladores, sincronia dos jogos, segurança, limites conhecidos e próximas atualizações.
 
 ## 🎮 Controle
 
