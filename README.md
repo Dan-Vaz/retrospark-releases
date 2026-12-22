@@ -53,6 +53,14 @@ Continue de onde parou, veja quem está jogando, as salas abertas dos seus jogos
 <td align="center"><sub>Estilo Faixas</sub></td><td align="center"><sub>Estilo Painel do jogador</sub></td><td align="center"><sub>Tema Claro</sub></td>
 </tr></table>
 
+### ✨ A imagem certa para o seu PC
+Escolha o console, analise o computador e ajuste resolução, modo de vídeo e velocidade, de 480p a 4K. No PlayStation 2, o RetroSpark testa o jogo no seu PC e encontra a melhor configuração sozinho.
+
+<table><tr>
+<td width="50%"><img src="telas/aj-qualidade.jpg" alt="Ajustes de qualidade do PlayStation 2"></td>
+<td width="50%"><img src="telas/qualidade-teste.jpg" alt="Resultado do teste automático"></td>
+</tr></table>
+
 ### 📚 Biblioteca
 Cada sistema com o seu desenho. Cada jogo com capa, resumo, tempo jogado, progresso e próximas conquistas. Se um jogo não abrir bem, troque o emulador só dele.
 
