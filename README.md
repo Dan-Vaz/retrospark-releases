@@ -4,6 +4,7 @@
   <a href="https://github.com/Dan-Vaz/retrospark-releases/releases/latest"><img alt="Baixar para Windows" src="https://img.shields.io/badge/⬇_BAIXAR_PARA_WINDOWS-ffb347?style=for-the-badge&labelColor=ffb347&color=ffb347" height="42"></a>
   &nbsp;
   <a href="Manual-do-RetroSpark.pdf"><img alt="Manual em PDF" src="https://img.shields.io/badge/📖_MANUAL_EM_PDF-2a211b?style=for-the-badge&color=2a211b" height="42"></a>
+  <a href="Documentacao-tecnica-do-RetroSpark.pdf"><img alt="Documentação técnica em PDF" src="https://img.shields.io/badge/🛠️_DOCUMENTAÇÃO_TÉCNICA-2a211b?style=for-the-badge&color=2a211b" height="42"></a>
 </p>
 
 <p align="center">
@@ -101,6 +102,8 @@ Conquista da semana, homebrews grátis para jogar na hora, notícias e lançamen
 **Precisa de:** Windows 10 ou 11 de 64 bits. Qualquer placa de vídeo serve para os consoles antigos; PS3 e PS4 pedem uma com Vulkan.
 
 📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 24 páginas e está pronto para imprimir.
+
+🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 22 páginas: núcleos, emuladores, sincronia dos jogos, segurança e limites conhecidos.
 
 ## 🎮 Controle
 
