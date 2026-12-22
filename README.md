@@ -1,96 +1,155 @@
-<p align="center"><img src="telas/banner.png" alt="RetroSpark — seus jogos clássicos, com capas, conquistas e partidas online"></p>
+<p align="center"><img src="telas/banner.jpg" alt="RetroSpark: seus jogos clássicos no PC, com capas, conquistas e partidas online"></p>
 
 <p align="center">
-  <a href="https://github.com/Dan-Vaz/retrospark-releases/releases/latest"><b>⬇&nbsp; Baixar para Windows</b></a>
-  &nbsp;·&nbsp; <a href="#-o-que-ele-faz">O que ele faz</a>
-  &nbsp;·&nbsp; <a href="#-como-instalar">Como instalar</a>
-  &nbsp;·&nbsp; <a href="#-perguntas-comuns">Perguntas comuns</a>
+  <a href="https://github.com/Dan-Vaz/retrospark-releases/releases/latest"><img alt="Baixar para Windows" src="https://img.shields.io/badge/⬇_BAIXAR_PARA_WINDOWS-ffb347?style=for-the-badge&labelColor=ffb347&color=ffb347" height="42"></a>
+  &nbsp;
+  <a href="Manual-do-RetroSpark.pdf"><img alt="Manual em PDF" src="https://img.shields.io/badge/📖_MANUAL_EM_PDF-2a211b?style=for-the-badge&color=2a211b" height="42"></a>
 </p>
 
 <p align="center">
-  <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-ffb347?style=for-the-badge&labelColor=1a120e">
-  <img alt="169 sistemas" src="https://img.shields.io/badge/sistemas-169-ffb347?style=for-the-badge&labelColor=1a120e">
-  <img alt="Atualiza sozinho" src="https://img.shields.io/badge/atualiza-sozinho-ffb347?style=for-the-badge&labelColor=1a120e">
+  <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10_e_11-ffb347?style=flat-square&labelColor=1a120e">
+  <img alt="Mais de 150 sistemas" src="https://img.shields.io/badge/sistemas-mais_de_150-ffb347?style=flat-square&labelColor=1a120e">
+  <img alt="Feito para controle" src="https://img.shields.io/badge/feito_para-controle-ffb347?style=flat-square&labelColor=1a120e">
+  <img alt="Atualiza sozinho" src="https://img.shields.io/badge/atualiza-sozinho-ffb347?style=flat-square&labelColor=1a120e">
+</p>
+
+<p align="center">
+  <a href="#-recursos">Recursos</a> · <a href="#-como-instalar">Como instalar</a> · <a href="#-controle">Controle</a> · <a href="#-sistemas">Sistemas</a> · <a href="#-perguntas-comuns">Perguntas</a> · <a href="#-créditos">Créditos</a>
 </p>
 
 ---
 
-O **RetroSpark** transforma o seu PC num console de jogos clássicos. Você liga, escolhe o perfil e joga: com **controle**, com capa e vídeo de cada jogo, **conquistas** do RetroAchievements e **partidas online** com gente do mundo todo. Feito pela **Ignyz**, com a raposa **Ignis** cuidando de tudo.
+O **RetroSpark** transforma o seu PC em um console de jogos clássicos. Você liga, escolhe o perfil e joga, **tudo pelo controle**. Ele baixa os emuladores, organiza a coleção, mostra capas e vídeos, liga as conquistas e abre salas online.
 
-## ⚠️ Antes de baixar: ele não traz jogos
+> [!IMPORTANT]
+> **O RetroSpark é só o console.** Ele não vem com jogos nem BIOS e não indica onde conseguir. Use os seus, que você tem o direito de usar.
 
-O RetroSpark é **só o console**. Ele **não vem com jogos nem com BIOS** e não indica onde conseguir.
+## ✨ Recursos
 
-- Os jogos vêm de **uma pasta sua** (no PC ou na nuvem do Sync.com). O RetroSpark organiza, mostra as capas e abre o jogo certo no emulador certo.
-- Alguns consoles precisam do **arquivo de BIOS do próprio aparelho**. Ele também é seu: copie do seu console.
-- Use só jogos e BIOS que você tem o direito de usar.
+<table>
+<tr>
+<td width="33%" valign="top"><h3>🎮 Feito para o controle</h3>Xbox, PlayStation e genéricos. Nada de mouse no meio do sofá, e <b>Select + Start</b> sai do jogo.</td>
+<td width="33%" valign="top"><h3>⚙️ Prepara tudo sozinho</h3>Baixa dos sites oficiais só os emuladores que os seus jogos precisam e confere os componentes do Windows.</td>
+<td width="33%" valign="top"><h3>👨‍👩‍👧 Para a casa toda</h3>Até 8 perfis, cada um com os seus saves, contas, avatar e sistema favorito.</td>
+</tr>
+<tr>
+<td valign="top"><h3>☁️ Jogos na nuvem</h3>Os jogos ficam no Sync.com ou em uma nuvem WebDAV e baixam só na hora de jogar.</td>
+<td valign="top"><h3>💾 Saves em todo lugar</h3>Pare em um PC e continue em outro. O save sobe sozinho quando você fecha o jogo.</td>
+<td valign="top"><h3>🎨 A sua cara</h3>Quatro estilos de tela inicial, cinco temas de cores, abertura animada com som.</td>
+</tr>
+</table>
 
-> **Emuladores: o RetroSpark cuida disso.** Na primeira configuração ele vê quais sistemas você tem e baixa dos sites oficiais o RetroArch, os núcleos e emuladores como PCSX2, Dolphin, PPSSPP, Cemu, RPCS3, xemu e Xenia, com barra de progresso. Se faltar algo depois, ele baixa sozinho ao abrir ou na hora de jogar.
+### 🏠 Início: tudo o que importa em uma tela
+Continue de onde parou, veja quem está jogando, as salas abertas dos seus jogos e as conquistas que faltam pouco.
 
-## 🖼️ Telas
+<p align="center"><img src="telas/inicio.jpg" alt="Tela inicial no estilo Mosaico"></p>
 
-<p align="center"><img src="telas/boasvindas.png" width="49%" alt="Boas-vindas da primeira configuração"> <img src="telas/perfil.png" width="49%" alt="Criação do perfil"></p>
-<p align="center"><img src="telas/perfis.png" width="49%" alt="Quem está jogando?"> <img src="telas/preparo.png" width="49%" alt="Preparando o console: baixa os emuladores"></p>
-<p align="center"><img src="telas/biblioteca.png" width="49%" alt="Biblioteca com capa, vídeo e conquistas"> <img src="telas/jogar.png" width="49%" alt="Jogar ou criar sala online"></p>
-<p align="center"><img src="telas/loja.png" width="49%" alt="Adicionar jogos"> <img src="telas/inicio.png" width="49%" alt="Tela inicial"></p>
+<table><tr>
+<td><img src="telas/inicio-faixas.jpg" alt="Estilo Faixas"></td>
+<td><img src="telas/inicio-painel.jpg" alt="Estilo Painel do jogador"></td>
+<td><img src="telas/tema-claro.jpg" alt="Tema Claro"></td>
+</tr><tr>
+<td align="center"><sub>Estilo Faixas</sub></td><td align="center"><sub>Estilo Painel do jogador</sub></td><td align="center"><sub>Tema Claro</sub></td>
+</tr></table>
 
-<sub>As capas e imagens dos jogos nas telas pertencem às suas empresas e aparecem só para mostrar como o programa funciona.</sub>
+### 📚 Biblioteca
+Cada sistema com o seu desenho. Cada jogo com capa, resumo, tempo jogado, progresso e próximas conquistas. Se um jogo não abrir bem, troque o emulador só dele.
 
-## ✨ O que ele faz
+<table><tr>
+<td width="50%"><img src="telas/bib-sistemas.jpg" alt="Sistemas da Biblioteca"></td>
+<td width="50%"><img src="telas/bib-jogo.jpg" alt="Um jogo na Biblioteca"></td>
+</tr></table>
 
-**Como um console de verdade**
-- **Prepara tudo sozinho**: baixa dos sites oficiais os emuladores que os seus jogos precisam, com barra de progresso.
-- **Primeira configuração** passo a passo, com avançar e voltar pelo controle: idioma, onde estão os jogos, perfil, sistema favorito, apelido online e contas.
-- **Perfis** para a casa toda (até 8), cada um com avatar, cor, sistema favorito, apelido e as **próprias contas**. Na abertura: *Quem está jogando?*
-- Tudo funciona pelo **controle** (Xbox, PlayStation e genéricos), além de teclado e mouse.
+### 🛒 Uma loja com os seus jogos
+Toda a sua coleção em prateleiras, com busca, salto por letra e página completa de cada jogo. O download mostra porcentagem, velocidade e tempo que falta, e dá para pausar e continuar.
 
-**Sua biblioteca, bonita**
-- **169 sistemas**, do Atari ao PlayStation 3, Wii U e Switch, arcades (MAME, FinalBurn Neo, CPS, Neo Geo) e portáteis.
-- **Capa, vídeo, telas e resumo** de cada jogo, baixados em segundo plano.
-- **Adicionar jogos**: a lista completa de cada sistema (mais de 200 mil nomes) para montar a sua biblioteca; os arquivos vêm da sua pasta.
-- Jogos na nuvem do **Sync.com** baixam só na hora de jogar, e dá para **desinstalar** para liberar espaço sem tirar da biblioteca.
-- Barras de progresso no estilo dos consoles para download, índice, conquistas e capas.
+<table><tr>
+<td width="50%"><img src="telas/loja.jpg" alt="Adicionar jogos"></td>
+<td width="50%"><img src="telas/baixando.jpg" alt="Página do jogo baixando"></td>
+</tr></table>
 
-**Conquistas e jogo online**
-- **RetroAchievements**: conquistas ligam sozinhas ao jogar, com selo 🏆 nos jogos que têm conquistas.
-- **Jogar online** pelo lobby público do RetroArch: crie uma **sala pública ou com senha**, escolha as vagas e veja as salas abertas do mesmo jogo, com ping e país. Quem joga com você não precisa ter o RetroSpark.
-- Confere se a sua ROM é **a mesma** do anfitrião antes de entrar.
+### 🌐 Jogar online
+Entre em salas do mundo todo, assista ou crie a sua, aberta ou com senha. O RetroSpark confere se a sua ROM é a mesma da sala e usa o emulador certo. Quem joga com você só precisa do RetroArch.
 
-**Sempre em dia**
-- **Atualiza sozinho**: quando sai uma versão nova, aparece um aviso e ela instala com um clique, conferida por resumo SHA-256.
+<p align="center"><img src="telas/rede.jpg" alt="Salas online"></p>
+
+### 🏆 Conquistas
+Ligadas ao [RetroAchievements](https://retroachievements.org): veja todos os seus jogos, o que falta em cada um e o que é mais fácil pegar agora.
+
+<p align="center"><img src="telas/conquistas.jpg" alt="Conquistas"></p>
+
+### 📰 Novidades e ⏱️ Speedruns
+Conquista da semana, homebrews grátis para jogar na hora, notícias e lançamentos. E os recordes de speedrun de milhares de jogos retrô, com vídeo.
+
+<table><tr>
+<td width="50%"><img src="telas/novidades.jpg" alt="Novidades"></td>
+<td width="50%"><img src="telas/speedruns.jpg" alt="Speedruns"></td>
+</tr></table>
 
 ## 📥 Como instalar
 
-1. Clique em [**Baixar para Windows**](https://github.com/Dan-Vaz/retrospark-releases/releases/latest) e baixe o arquivo `RetroSpark-Setup-....exe`.
-2. Abra o arquivo. O Windows pode mostrar um aviso azul, porque o programa não tem assinatura paga: clique em **Mais informações** e depois em **Executar assim mesmo**.
-3. O RetroSpark abre na **primeira configuração**. Siga os passos com o controle ou o mouse.
+1. Abra a [**versão mais nova**](https://github.com/Dan-Vaz/retrospark-releases/releases/latest) e baixe o arquivo `RetroSpark-Setup-….exe`.
+2. Abra o arquivo. O Windows pode mostrar um aviso azul, porque o programa não tem assinatura paga: clique em **Mais informações** e em **Executar assim mesmo**.
+3. Siga a primeira configuração com o controle ou o mouse.
 
-Requer Windows 10 ou 11, de 64 bits. Não precisa de permissão de administrador.
+<table><tr>
+<td width="33%"><img src="telas/wz-perfil.jpg" alt="Criar o perfil"></td>
+<td width="33%"><img src="telas/wz-jogos.jpg" alt="Escolher onde estão os jogos"></td>
+<td width="33%"><img src="telas/wz-componentes.jpg" alt="Componentes do Windows"></td>
+</tr></table>
+
+**Precisa de:** Windows 10 ou 11 de 64 bits. Qualquer placa de vídeo serve para os consoles antigos; PS3 e PS4 pedem uma com Vulkan.
+
+📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 24 páginas e está pronto para imprimir.
+
+## 🎮 Controle
+
+| Botão | O que faz |
+|---|---|
+| **A** / **B** | Abrir / voltar |
+| **LB** e **RB** | Trocar de aba |
+| **LT** e **RT** | Pular de letra, de sistema ou de categoria |
+| **Start** | Opções da tela. No Início, troca de perfil |
+| **Select** | Notificações e downloads |
+| **Select + Start** (segurar) | Sair do jogo |
+
+## 🕹️ Sistemas
+
+| | |
+|---|---|
+| **Nintendo** | NES, Super Nintendo, Nintendo 64, GameCube, Wii, Wii U, Switch, Game Boy, Color, Advance, DS, 3DS |
+| **Sega** | Master System, Mega Drive, Sega CD, 32X, Saturn, Dreamcast, Game Gear |
+| **Sony** | PlayStation, PS2, PS3, PS4, PSP, PS Vita |
+| **Microsoft** | Xbox, Xbox 360, MSX, MS-DOS |
+| **Arcade** | MAME, FinalBurn Neo, CPS-1, 2 e 3, Neo Geo, Naomi, Atomiswave, Model 2 e 3 |
+| **E mais** | Atari, PC Engine, Neo Geo Pocket, 3DO, Amiga, Commodore 64, ZX Spectrum, WonderSwan, ScummVM… |
+
+<sub>Alguns consoles pedem a BIOS ou o firmware do seu próprio aparelho. PS3, PS4, Switch e Xbox 360 exigem um PC forte, e nem todo jogo roda. Os sistemas mais raros ainda não foram todos testados.</sub>
 
 ## ❓ Perguntas comuns
 
-**Abri o programa e a biblioteca está vazia.**
-O RetroSpark mostra os jogos da pasta que você escolheu na primeira configuração (Ajustes → Origem). As pastas seguem a organização `sistema\jogo`, por exemplo `snes\Meu Jogo.zip`.
+<details><summary><b>Vocês fornecem jogos ou BIOS?</b></summary><br>Não. O RetroSpark é só o console.</details>
 
-**Vocês fornecem jogos ou BIOS?**
-Não. O RetroSpark é só o console.
+<details><summary><b>Instalei e a Biblioteca está vazia. E agora?</b></summary><br>Ponha os seus jogos na pasta de ROMs (<b>Ajustes › Jogos e pastas › Abrir a pasta de ROMs</b>), arraste um jogo para a janela ou conecte a sua nuvem. Depois escolha o que quer em <b>Adicionar jogos</b>.</details>
 
-**Meus dados vão para algum lugar?**
-Não para a Ignyz. As senhas e chaves ficam **só no seu PC**, no Gerenciador de Credenciais do Windows. O programa conversa direto com os serviços que você conectar (RetroAchievements, ScreenScraper, Sync.com) e com o lobby do RetroArch quando você joga online.
+<details><summary><b>Meus dados vão para algum lugar?</b></summary><br>Nada vai para a Ignyz. As senhas ficam só no seu PC, no Gerenciador de Credenciais do Windows, e o programa fala direto com os serviços que você conectar. Ao jogar online, o seu apelido e o nome do jogo aparecem na lista pública de salas do RetroArch.</details>
 
-**Como funcionam as atualizações?**
-O RetroSpark olha esta página de lançamentos de tempos em tempos. Quando aparece uma versão nova, ele avisa; ao aceitar, baixa, confere e instala sem perguntas, e abre de novo já atualizado. Seus jogos, perfis e capas ficam onde estão.
+<details><summary><b>Preciso de alguma conta ou chave?</b></summary><br>Para jogar, ver capas e entrar em salas, não. Esta versão pública não traz chaves de serviços: a lista de conquistas pede a sua chave da Web API do RetroAchievements (grátis), e os vídeos e resumos pedem uma chave de desenvolvedor do ScreenScraper. As lives da Twitch e do YouTube na aba Speedruns ficam de fora.</details>
 
-**Capas e conquistas precisam de chave?**
-As capas principais (libretro-thumbnails) não. Vídeos e resumos do ScreenScraper e a lista de conquistas usam chaves de acesso: conecte as suas contas em Ajustes ou use **Importar chaves**.
+<details><summary><b>Como ele se atualiza?</b></summary><br>Ele procura versões novas nesta página. Quando aparece uma, avisa; você aceita, ele baixa, confere o arquivo (SHA-256), instala e abre de novo. Jogos, perfis e saves ficam onde estão.</details>
+
+<details><summary><b>Um jogo abre e fecha logo. O que faço?</b></summary><br>O RetroSpark oferece tentar outro emulador na hora. Confira também <b>Ajustes › Componentes</b> e se o console precisa de BIOS.</details>
 
 ## 🙏 Créditos
 
-O RetroSpark usa dados públicos de projetos incríveis, sem ser afiliado a eles:
-[libretro-database](https://github.com/libretro/libretro-database) (CC BY-SA 4.0) para os nomes dos jogos,
-[libretro-thumbnails](https://github.com/libretro-thumbnails/libretro-thumbnails) para as capas,
-[ScreenScraper](https://www.screenscraper.fr) para vídeos e resumos,
-[RetroAchievements](https://retroachievements.org) para as conquistas e o
-[RetroArch](https://www.retroarch.com) para emulação e jogo online.
+O RetroSpark é gratuito e usa projetos incríveis, sem ser afiliado a eles:
+[RetroArch e Libretro](https://www.retroarch.com) (emulação e jogo online) ·
+[libretro-database](https://github.com/libretro/libretro-database) (nomes, CC BY-SA 4.0) ·
+[libretro-thumbnails](https://github.com/libretro-thumbnails/libretro-thumbnails) (capas) ·
+[RetroAchievements](https://retroachievements.org) (conquistas) ·
+[ScreenScraper](https://www.screenscraper.fr) (vídeos e resumos) ·
+[speedrun.com](https://www.speedrun.com) (recordes, CC BY-NC 4.0) ·
+[Homebrew Hub](https://hh.gbdev.io) (jogos feitos por fãs) ·
+Time Extension, RetroRGB e releases.com (notícias e lançamentos).
 
-<p align="center"><sub>RetroSpark é uma marca da <b>Ignyz</b>. Nomes de consoles e jogos pertencem aos seus donos.</sub></p>
+<p align="center"><sub>As telas usam um perfil de demonstração, com nomes e números de exemplo. Nomes de consoles e jogos, capas e imagens pertencem às suas empresas e aparecem só para mostrar como o programa funciona.<br>RetroSpark é uma marca da <b>Ignyz</b>.</sub></p>
