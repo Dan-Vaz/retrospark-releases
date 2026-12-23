@@ -94,12 +94,15 @@ A aba Rede junta quem está jogando agora em nove tipos de console: clássicos, 
 - **Crie a sua sala**, aberta ou com senha. Nos clássicos, quem entra só precisa do RetroArch.
 - **GameCube e Wii** têm sala dentro do RetroSpark, com código para um amigo e conversa.
 - **Avise-me:** escolha um jogo, e ele chama você quando alguém aparecer.
+- **Histórico:** cada partida fica guardada, com o jogo, o console, a sala e o tempo jogado.
 - **Tudo pelo controle**, até o aviso do Firewall do Windows.
 
 <table><tr>
 <td width="62%"><img src="telas/rede-sala.jpg" alt="Sala de Mario Kart Wii"></td>
 <td width="38%"><img src="telas/rede-agora.jpg" alt="Jogar com alguém agora"></td>
 </tr></table>
+
+<p align="center"><img src="telas/historico.jpg" alt="Histórico das partidas online"></p>
 
 <sub>O PS3 pede uma conta grátis da RPCN, e alguns jogos de PS2 e Dreamcast pedem uma conta própria, criada uma vez só. A quantidade de gente muda com a hora.</sub>
 
@@ -131,9 +134,9 @@ Conquista da semana, homebrews grátis para jogar na hora, notícias e lançamen
 
 **Precisa de:** Windows 10 ou 11 de 64 bits. Qualquer placa de vídeo serve para os consoles antigos; PS3 e PS4 pedem uma com Vulkan.
 
-📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 35 páginas, com o passo a passo de tudo o que você precisa colocar, e está pronto para imprimir.
+📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 36 páginas, com o passo a passo de tudo o que você precisa colocar, e está pronto para imprimir.
 
-🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 28 páginas: núcleos, emuladores, jogo em rede, sincronia dos jogos, segurança, limites conhecidos e próximas atualizações.
+🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 29 páginas: núcleos, emuladores, jogo em rede, sincronia dos jogos, segurança, limites conhecidos e próximas atualizações.
 
 ## 🧰 Deixar tudo pronto
 
