@@ -20,7 +20,7 @@
 
 ---
 
-O **RetroSpark** transforma o seu PC em um console de jogos clássicos. Você liga, escolhe o perfil e joga, **tudo pelo controle**. Ele baixa os emuladores, organiza a coleção, mostra capas e vídeos, liga as conquistas e abre salas online.
+O **RetroSpark** transforma o seu PC em um console de jogos clássicos. Você liga, escolhe o perfil e joga, **tudo pelo controle**. Ele baixa os emuladores, organiza a coleção, mostra capas e vídeos, liga as conquistas e encontra gente para jogar online.
 
 > [!IMPORTANT]
 > **O RetroSpark é só o console.** Ele não vem com jogos nem BIOS e não indica onde conseguir. Use os seus, que você tem o direito de usar.
@@ -53,8 +53,16 @@ Continue de onde parou, veja quem está jogando, as salas abertas dos seus jogos
 <td align="center"><sub>Estilo Faixas</sub></td><td align="center"><sub>Estilo Painel do jogador</sub></td><td align="center"><sub>Tema Claro</sub></td>
 </tr></table>
 
+### 🕹️ Ou no modo Simples
+Prefere só jogar? Passe pelos consoles, escolha o jogo e jogue. Cada perfil usa o modo que quiser e troca quando quiser.
+
+<table><tr>
+<td width="50%"><img src="telas/simples.jpg" alt="Modo Simples: a faixa de consoles"></td>
+<td width="50%"><img src="telas/simples-lista.jpg" alt="Modo Simples: os jogos do console"></td>
+</tr></table>
+
 ### ✨ A imagem certa para o seu PC
-Escolha o console, analise o computador e ajuste resolução, modo de vídeo e velocidade, de 480p a 4K. No PlayStation 2, o RetroSpark testa o jogo no seu PC e encontra a melhor configuração sozinho.
+O RetroSpark ajusta cada emulador à força do seu computador. Um jogo está lento? No menu dele, **🎯 Testar configuração** testa sozinho, escolhe a melhor e salva. Quem gosta de mexer escolhe resolução (480p a 4K), modo de vídeo e velocidade de cada console.
 
 <table><tr>
 <td width="50%"><img src="telas/aj-qualidade.jpg" alt="Ajustes de qualidade do PlayStation 2"></td>
@@ -77,10 +85,23 @@ Toda a sua coleção em prateleiras, com busca, salto por letra e página comple
 <td width="50%"><img src="telas/baixando.jpg" alt="Página do jogo baixando"></td>
 </tr></table>
 
-### 🌐 Jogar online
-Entre em salas do mundo todo, assista ou crie a sua, aberta ou com senha. O RetroSpark confere se a sua ROM é a mesma da sala e usa o emulador certo. Quem joga com você só precisa do RetroArch.
+### 🌐 Jogar online, mesmo sem ter com quem
+A aba Rede junta quem está jogando agora em nove tipos de console: clássicos, PS2, PS3, PSP, GameCube e Wii, Mario Kart Wii, Switch, Dreamcast e Xbox 360 (este, só para ver). Aperte **Y** e o RetroSpark acha alguém para você jogar.
 
-<p align="center"><img src="telas/rede.jpg" alt="Salas online"></p>
+<p align="center"><img src="telas/rede.jpg" alt="Quem está jogando agora, em todos os consoles"></p>
+
+- **Tudo pronto:** ele baixa o jogo da sua nuvem, liga a internet do emulador e desfaz depois.
+- **Crie a sua sala**, aberta ou com senha. Nos clássicos, quem entra só precisa do RetroArch.
+- **GameCube e Wii** têm sala dentro do RetroSpark, com código para um amigo e conversa.
+- **Avise-me:** escolha um jogo, e ele chama você quando alguém aparecer.
+- **Tudo pelo controle**, até o aviso do Firewall do Windows.
+
+<table><tr>
+<td width="62%"><img src="telas/rede-sala.jpg" alt="Sala de Mario Kart Wii"></td>
+<td width="38%"><img src="telas/rede-agora.jpg" alt="Jogar com alguém agora"></td>
+</tr></table>
+
+<sub>O PS3 pede uma conta grátis da RPCN, e alguns jogos de PS2 e Dreamcast pedem uma conta própria, criada uma vez só. A quantidade de gente muda com a hora.</sub>
 
 ### 🏆 Conquistas
 Ligadas ao [RetroAchievements](https://retroachievements.org): veja todos os seus jogos, o que falta em cada um e o que é mais fácil pegar agora.
@@ -110,9 +131,9 @@ Conquista da semana, homebrews grátis para jogar na hora, notícias e lançamen
 
 **Precisa de:** Windows 10 ou 11 de 64 bits. Qualquer placa de vídeo serve para os consoles antigos; PS3 e PS4 pedem uma com Vulkan.
 
-📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 29 páginas, com o passo a passo de tudo o que você precisa colocar, e está pronto para imprimir.
+📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 35 páginas, com o passo a passo de tudo o que você precisa colocar, e está pronto para imprimir.
 
-🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 24 páginas: núcleos, emuladores, sincronia dos jogos, segurança, limites conhecidos e próximas atualizações.
+🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 28 páginas: núcleos, emuladores, jogo em rede, sincronia dos jogos, segurança, limites conhecidos e próximas atualizações.
 
 ## 🧰 Deixar tudo pronto
 
@@ -153,7 +174,7 @@ O RetroSpark baixa sozinho os emuladores principais e as capas. Estas partes sã
 | **A** / **B** | Abrir / voltar |
 | **LB** e **RB** | Trocar de aba |
 | **LT** e **RT** | Pular de letra, de sistema ou de categoria |
-| **Start** | Opções da tela. No Início, troca de perfil |
+| **Start** | Opções da tela. No Início, troca de perfil. No modo Simples, abre o menu |
 | **Select** | Notificações e downloads |
 | **Select + Start** (segurar) | Sair do jogo |
 | **Select + X** / **Select + Y** | Salvar o ponto exato do jogo / voltar a ele (jogos do RetroArch) |
@@ -179,11 +200,13 @@ O RetroSpark baixa sozinho os emuladores principais e as capas. Estas partes sã
 
 <details><summary><b>Instalei e a Biblioteca está vazia. E agora?</b></summary><br>Ponha os seus jogos na pasta de ROMs (<b>Ajustes › Jogos e pastas › Abrir a pasta de ROMs</b>), arraste um jogo para a janela ou conecte a sua nuvem. Depois escolha o que quer em <b>Adicionar jogos</b>.</details>
 
-<details><summary><b>Meus dados vão para algum lugar?</b></summary><br>Nada vai para a Ignyz. As senhas ficam só no seu PC, no Gerenciador de Credenciais do Windows, e o programa fala direto com os serviços que você conectar. Ao jogar online, o seu apelido e o nome do jogo aparecem na lista pública de salas do RetroArch.</details>
+<details><summary><b>Meus dados vão para algum lugar?</b></summary><br>Nada vai para a Ignyz. As senhas ficam só no seu PC, no Gerenciador de Credenciais do Windows, e o programa fala direto com os serviços que você conectar. Ao jogar online, o seu apelido e o nome do jogo aparecem na lista pública do serviço usado.</details>
 
-<details><summary><b>Preciso de alguma conta ou chave?</b></summary><br>Para jogar, ver capas e entrar em salas, não. Esta versão pública não traz chaves de serviços: a lista de conquistas pede a sua chave da Web API do RetroAchievements (grátis), e os vídeos e resumos pedem uma chave de desenvolvedor do ScreenScraper. As lives da Twitch e do YouTube na aba Speedruns ficam de fora.</details>
+<details><summary><b>Preciso de alguma conta ou chave?</b></summary><br>Para jogar, ver capas e entrar em salas dos clássicos, não. Esta versão pública não traz chaves de serviços: a lista de conquistas pede a sua chave da Web API do RetroAchievements (grátis), e os vídeos e resumos pedem uma chave de desenvolvedor do ScreenScraper. As lives da Twitch e do YouTube na aba Speedruns ficam de fora.</details>
 
 <details><summary><b>Como ele se atualiza?</b></summary><br>Ele procura versões novas nesta página. Quando aparece uma, avisa; você aceita, ele baixa, confere o arquivo (SHA-256), instala e abre de novo. Jogos, perfis e saves ficam onde estão.</details>
+
+<details><summary><b>Abri um jogo online e não vi ninguém. E agora?</b></summary><br>No PSP, PS2, PS3, Switch e Dreamcast, o jogo abre conectado, mas a sala se escolhe dentro dele. O manual mostra o modo certo de cada console.</details>
 
 <details><summary><b>Um jogo abre e fecha logo. O que faço?</b></summary><br>O RetroSpark oferece tentar outro emulador na hora. Confira também <b>Ajustes › Componentes</b> e se o console precisa de BIOS.</details>
 
@@ -197,6 +220,7 @@ O RetroSpark é gratuito e usa projetos incríveis, sem ser afiliado a eles:
 [ScreenScraper](https://www.screenscraper.fr) (vídeos e resumos) ·
 [speedrun.com](https://www.speedrun.com) (recordes, CC BY-NC 4.0) ·
 [Homebrew Hub](https://hh.gbdev.io) (jogos feitos por fãs) ·
+[Dolphin](https://dolphin-emu.org), [PPSSPP](https://www.ppsspp.org), [Ryujinx](https://ryujinx.app), [RPCS3](https://rpcs3.net), [PSRewired](https://psrewired.com), [PS2 Online](https://ps2online.com), [Dreamcast Now](https://dreamcast.online/now), [Retro Rewind](https://rwfc.net) e Xenia Netplay (jogo online) ·
 Time Extension, RetroRGB e releases.com (notícias e lançamentos).
 
 <p align="center"><sub>As telas usam um perfil de demonstração, com nomes e números de exemplo. Nomes de consoles e jogos, capas e imagens pertencem às suas empresas e aparecem só para mostrar como o programa funciona.<br>RetroSpark é uma marca da <b>Ignyz</b>.</sub></p>
