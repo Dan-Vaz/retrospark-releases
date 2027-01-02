@@ -87,6 +87,16 @@ Toda a sua coleção em prateleiras, com busca, salto por letra e página comple
 <td width="50%"><img src="telas/baixando.jpg" alt="Página do jogo baixando"></td>
 </tr></table>
 
+### 🖥️ Jogos de PC também
+Os seus jogos de Windows ganham um lugar na lista, com capa. Escolha **Jogar**: na primeira vez, o RetroSpark extrai o `.zip`, `.7z` ou `.rar`, acha o programa do jogo e abre. **Select + Start** sai, como nos consoles.
+
+<table><tr>
+<td width="66%"><img src="telas/pc-lista.jpg" alt="Jogos de PC no modo Simples"></td>
+<td width="34%"><img src="telas/pc-programa.jpg" alt="Escolher qual programa abre o jogo"></td>
+</tr></table>
+
+<sub>Um jogo de PC é um programa como qualquer outro: só abra os de quem você confia. Jogos que só vêm com instalador cheio de perguntas podem não abrir sozinhos.</sub>
+
 ### 🌐 Jogar online, mesmo sem ter com quem
 A aba **Partidas online** junta quem está jogando agora em nove tipos de console: clássicos, PS2, PS3, PSP, GameCube e Wii, Mario Kart Wii, Switch, Dreamcast e Xbox 360 (este, só para ver). Aperte **Y** e o RetroSpark acha alguém para você jogar.
 
@@ -121,6 +131,13 @@ Antes de abrir um jogo, o RetroSpark confere o save na sua nuvem. Jogou em dois 
 <td width="50%"><img src="telas/saves-guardados.jpg" alt="Saves guardados do jogo"></td>
 </tr></table>
 
+### 📱 No celular, com os mesmos saves
+O RetroSpark também existe para Android. Ele busca o jogo na sua nuvem, abre com os botões na tela e leva o save de volta. Baixe o [**aplicativo para Android**](https://github.com/Dan-Vaz/retrospark-releases/releases/tag/android).
+
+<p align="center"><img src="telas/celular-consoles.jpg" width="230" alt="RetroSpark no celular: a faixa de consoles"> &nbsp; <img src="telas/celular-jogos.jpg" width="230" alt="RetroSpark no celular: os jogos do console"></p>
+
+<sub>Precisa de Android 8 ou mais novo, com processador de 64 bits, e dos jogos no Sync.com. Jogos de PC, PS3, PS4, Switch e Xbox não aparecem no celular.</sub>
+
 ### 📰 Novidades
 Os 10 lançamentos que todo mundo está esperando, com trailer e contagem de dias. E tudo o que chegou à sua coleção, dia por dia.
 
@@ -144,15 +161,15 @@ A Ignis é a raposa do RetroSpark. Em alguns jogos, ela joga do começo ao fim n
 
 **Precisa de:** Windows 10 ou 11 de 64 bits. Qualquer placa de vídeo serve para os consoles antigos; PS3 e PS4 pedem uma com Vulkan.
 
-📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 37 páginas, com o passo a passo de tudo o que você precisa colocar, e está pronto para imprimir.
+📖 O [**manual em PDF**](Manual-do-RetroSpark.pdf) tem 39 páginas, com o passo a passo de tudo o que você precisa colocar, e está pronto para imprimir.
 
-🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 30 páginas: núcleos, emuladores, partidas online, sincronia dos jogos e dos saves, segurança, limites conhecidos e próximas atualizações.
+🛠️ A [**documentação técnica em PDF**](Documentacao-tecnica-do-RetroSpark.pdf) tem 32 páginas: núcleos, emuladores, jogos de PC, partidas online, sincronia dos jogos e dos saves, segurança, limites conhecidos e próximas atualizações.
 
 ## 🧰 Deixar tudo pronto
 
 O RetroSpark baixa sozinho os emuladores principais e as capas. Estas partes são com você:
 
-**1. Jogos.** Em **Ajustes › Jogos e pastas**, abra a pasta de ROMs, copie cada jogo para a pasta do console dele e escolha **Atualizar a Biblioteca**. Ou conecte o seu Sync.com.
+**1. Jogos.** Em **Ajustes › Jogos e pastas**, abra a pasta de ROMs, copie cada jogo para a pasta do console dele e escolha **Atualizar a Biblioteca**. Ou conecte o seu Sync.com: o nome das pastas é livre, e o RetroSpark entende.
 
 **2. Contas (opcional).** Em **Ajustes › Contas**, entre no RetroAchievements (conquistas) e no ScreenScraper (vídeos). As duas são grátis.
 
@@ -200,7 +217,7 @@ O RetroSpark baixa sozinho os emuladores principais e as capas. Estas partes sã
 | **Nintendo** | NES, Super Nintendo, Nintendo 64, GameCube, Wii, Wii U, Switch, Game Boy, Color, Advance, DS, 3DS |
 | **Sega** | Master System, Mega Drive, Sega CD, 32X, Saturn, Dreamcast, Game Gear |
 | **Sony** | PlayStation, PS2, PS3, PS4, PSP, PS Vita |
-| **Microsoft** | Xbox, Xbox 360, MSX, MS-DOS |
+| **Microsoft** | PC (Windows), MS-DOS, Xbox, Xbox 360, MSX |
 | **Arcade** | MAME, FinalBurn Neo, CPS-1, 2 e 3, Neo Geo, Naomi, Atomiswave, Model 2 e 3 |
 | **E mais** | Atari, PC Engine, Neo Geo Pocket, 3DO, Amiga, Commodore 64, ZX Spectrum, WonderSwan, ScummVM… |
 
@@ -222,6 +239,8 @@ O RetroSpark baixa sozinho os emuladores principais e as capas. Estas partes sã
 
 <details><summary><b>Tenho jogos de PS4 em .pkg. Como instalo?</b></summary><br>Ponha o arquivo na pasta <code>ps4</code> e escolha <b>Jogar</b>. Na primeira vez, o RetroSpark instala sozinho.</details>
 
+<details><summary><b>Um jogo de PC abriu o programa errado. Como troco?</b></summary><br>Nas opções do jogo, escolha <b>Programa do jogo</b> e aponte o certo. A escolha fica guardada.</details>
+
 <details><summary><b>Abri um jogo online e não vi ninguém. E agora?</b></summary><br>No PSP, PS2, PS3, Switch e Dreamcast, o jogo abre conectado, mas a sala se escolhe dentro dele. O manual mostra o modo certo de cada console.</details>
 
 <details><summary><b>Um jogo abre e fecha logo. O que faço?</b></summary><br>O RetroSpark oferece tentar outro emulador na hora. Confira também <b>Ajustes › Componentes</b> e se o console precisa de BIOS.</details>
@@ -235,7 +254,7 @@ O RetroSpark é gratuito e usa projetos incríveis, sem ser afiliado a eles:
 [RetroAchievements](https://retroachievements.org) (conquistas) ·
 [ScreenScraper](https://www.screenscraper.fr) (vídeos e resumos) ·
 [TASVideos](https://tasvideos.org) (as partidas que a Ignis segue, CC BY 2.0) ·
-[IGDB](https://www.igdb.com) e Steam (lançamentos) ·
+[IGDB](https://www.igdb.com) e Steam (lançamentos e capas dos jogos de PC) ·
 [Dolphin](https://dolphin-emu.org), [PPSSPP](https://www.ppsspp.org), [Ryujinx](https://ryujinx.app), [RPCS3](https://rpcs3.net), [PSRewired](https://psrewired.com), [PS2 Online](https://ps2online.com), [Dreamcast Now](https://dreamcast.online/now), [Retro Rewind](https://rwfc.net) e Xenia Netplay (jogo online).
 
 <p align="center"><sub>As telas usam um perfil de demonstração, com nomes e números de exemplo. Nomes de consoles e jogos, capas e imagens pertencem às suas empresas e aparecem só para mostrar como o programa funciona.<br>RetroSpark é uma marca da <b>Ignyz</b>.</sub></p>
