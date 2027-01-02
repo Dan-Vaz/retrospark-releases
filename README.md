@@ -14,6 +14,8 @@
   <img alt="Atualiza sozinho" src="https://img.shields.io/badge/atualiza-sozinho-ffb347?style=flat-square&labelColor=1a120e">
 </p>
 
+<p align="center">📅 Projeto iniciado em <b>20 de dezembro de 2026</b></p>
+
 <p align="center">
   <a href="#-recursos">Recursos</a> · <a href="#-como-instalar">Como instalar</a> · <a href="#-deixar-tudo-pronto">Deixar tudo pronto</a> · <a href="#-controle">Controle</a> · <a href="#-sistemas">Sistemas</a> · <a href="#-perguntas-comuns">Perguntas</a> · <a href="#-créditos">Créditos</a>
 </p>
